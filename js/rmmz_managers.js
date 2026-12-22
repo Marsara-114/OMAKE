@@ -857,7 +857,7 @@ ImageManager._system = {};
 ImageManager._emptyBitmap = new Bitmap(1, 1);
 
 ImageManager.loadAnimation = function(filename) {
-    return this.loadBitmap("img/Animations/", filename);
+    return this.loadBitmap("img/animations/", filename);
 };
 
 ImageManager.loadBattleback1 = function(filename) {
